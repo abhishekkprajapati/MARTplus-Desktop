@@ -16,7 +16,7 @@ A standalone, production-grade **Java Swing desktop e-commerce platform** engine
 This project is structured specifically to satisfy the **Java GUI-Based Projects Marking Rubric**:
 
 | Rubric Assessment Field |  Core Concepts Implemented | Primary Implementation Classes & Packages | Verification Test Suite | Detailed Doc |
-| :--- | :---: | :--- | :--- | :--- | :---: |
+| :--- | | :--- | :--- | :--- | :---: |
 | **1. OOP Implementation** | Polymorphism, Inheritance, Exception Handling, Interfaces, Factory Pattern | `BaseDashboard`, `DashboardView`, `RoleDashboardFactory`, `GenericDao<T,ID>`, `ApplicationException` hierarchy | `RoleDashboardFactoryTest`, `GenericDaoTest`, `ValidationUtilTest` | [OOP Docs](docs/oop-implementation.md) |
 | **2. Collections & Generics**  | Generic DAO contracts, type-safe POJO collections, thread-safe concurrent maps | `GenericDao<T,ID>`, `AbstractJdbcDao<T,ID>`, `List<Product>`, `Set<Long>`, `Map<Long,Product>`, `ConcurrentHashMap` | `GenericDaoTest`, `StockValidationTest` | [Collections Docs](docs/collections-generics.md) |
 | **3. Multithreading & Synchronization**  | Swing EDT safety, background worker thread pools, fine-grained `ReentrantLock` striping | `AsyncOperation<T>`, `BackgroundTaskManager`, `InventoryLockManager`, `SwingUtilities.invokeLater()` | `InventoryLockManagerTest` | [Concurrency Docs](docs/multithreading-synchronization.md) |
